@@ -9,7 +9,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition
         id="PBPIntro"
         component={Intro}
-        durationInFrames={270} // 9 seconds at 30fps
+        durationInFrames={300} // 10 seconds at 30fps
         fps={30}
         width={1920}
         height={1080}
@@ -17,7 +17,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition
         id="PBPOutro"
         component={Outro}
-        durationInFrames={240} // 8 seconds at 30fps
+        durationInFrames={270} // 9 seconds at 30fps
         fps={30}
         width={1920}
         height={1080}
